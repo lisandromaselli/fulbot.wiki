@@ -3,6 +3,7 @@
 * /match
 * /in
 * /out
+* /draft
 
 ## match
 needs to control every aspect of a match,
@@ -15,3 +16,8 @@ suscribes to this week match
 
 # out
 unsuscribes to this week match
+
+# draft
+* draft strategies to suggest
+* draft maker
+* draft watcher
